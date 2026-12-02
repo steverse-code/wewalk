@@ -1,8 +1,8 @@
 # WeWalk
 
-Support and privacy policy pages for the WeWalk iPhone app by Seoul Factory.
+Support board for the WeWalk iPhone app by Seoul Factory.
 
-- Support: https://steverse-code.github.io/wewalk/
-- Privacy policy: https://steverse-code.github.io/wewalk/privacy.html
+- Support: https://www.seoulfactory.kr/wewalk
+- Privacy policy: https://www.seoulfactory.kr/wewalk/privacy.html
 
-Questions and bug reports: open an issue in this repository.
+Questions and bug reports: open an issue in this repository. Issues are public, so please do not include health or other personal details.
